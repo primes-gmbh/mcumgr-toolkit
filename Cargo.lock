@@ -1303,12 +1303,14 @@ dependencies = [
 name = "mcumgrctl"
 version = "0.21.0"
 dependencies = [
+ "base64",
  "chrono",
  "ciborium",
  "clap",
  "clap_complete",
  "clap_mangen",
  "console",
+ "crc",
  "env_logger",
  "hex",
  "indicatif",
@@ -1319,6 +1321,7 @@ dependencies = [
  "pretty-hex",
  "serde_json",
  "serialport",
+ "sha2",
  "thiserror",
 ]
 

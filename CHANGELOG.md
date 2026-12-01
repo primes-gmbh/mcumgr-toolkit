@@ -6,6 +6,17 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 
+## [0.21.1] - xxxx-xx-xx
+
+### Changes
+
+- Add raw upload for user-defined upload commands that chunk like image upload
+    - Rust: `MCUmgrClient::raw_upload`
+    - Python: `MCUmgrClient.raw_upload`
+    - CLI: `raw-upload`
+- CLI: add `--progress-lines` to print machine-readable transfer progress to stderr
+
+
 ## [0.21.0] - 2026-11-27
 
 ### Breaking changes
@@ -628,6 +639,7 @@ Initial release, not feature complete yet.
 
 Primarily to test release workflow.
 
+[0.21.1]: https://github.com/Finomnis/mcumgr-toolkit/compare/0.21.0...0.21.1
 [0.21.0]: https://github.com/Finomnis/mcumgr-toolkit/compare/0.20.0...0.21.0
 [0.20.0]: https://github.com/Finomnis/mcumgr-toolkit/compare/0.19.3...0.20.0
 [0.19.3]: https://github.com/Finomnis/mcumgr-toolkit/compare/0.19.2...0.19.3
